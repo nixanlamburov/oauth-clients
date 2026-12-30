@@ -1,0 +1,13 @@
+{
+  "client_id": "https://nixanlamburov.github.io/oauth-clients/openclaw-mcp.json",
+  "client_name": "OpenClaw MCP \u2014 Nikolay Lamburov",
+  "client_uri": "https://openclaw.ai",
+  "logo_uri": "https://openclaw.ai/apple-touch-icon.png",
+  "redirect_uris": [
+    "http://127.0.0.1:18789/oauth/mcp/callback",
+    "http://localhost:18789/oauth/mcp/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
